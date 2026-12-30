@@ -1,6 +1,6 @@
 # PTP1B · Allosteric Fragment Pose Ranking
 
-**Experimental structures → molecular docking → interpretable ML → measured pose accuracy**
+**Experimental structures -> molecular docking -> interpretable ML -> measured pose accuracy**
 
 A reproducible computational study of a specific drug-discovery question:
 **can receptor-contact features help rank PTP1B fragment poses better than the
@@ -177,16 +177,9 @@ Real-data integration checks require downloaded structures and docking tools;
 they skip when the dataset is absent. Unit-test fixtures are not research data.
 The full real-data experiment has not been validated in the delivery workspace.
 
-## Scope
-
-Five related fragments and two series support an exploratory case study, not a
-generalizable AI-performance claim. The rigid holo receptor and known pocket are
-optimistic assumptions. Waters, receptor flexibility and crystal packing are not
-modeled. Bootstrap intervals are descriptive; docking scores are not measured
-affinities. This project performs no MD and makes no therapeutic-efficacy claim.
-
+## References
 **Reference:** Greisman et al. (2023), *Discovery and Validation of the Binding
 Poses of Allosteric Fragment Hits to Protein Tyrosine Phosphatase 1b: From Molecular
 Dynamics Simulations to X-ray Crystallography*,
 [JCIM · DOI: 10.1021/acs.jcim.3c00236](https://doi.org/10.1021/acs.jcim.3c00236).
-Code developed with AI assistance.
+
